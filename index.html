@@ -1,0 +1,2379 @@
+<!doctype html>
+<html lang="id" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0" />
+    <title>
+      Dinda Safira Wardah, S.Psi | Social Media Specialist,
+      Content Creator & HR Enthusiast
+    </title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Plus Jakarta Sans & Playfair Display -->
+    <link
+      rel="preconnect"
+      href="https://fonts.googleapis.com" />
+    <link
+      rel="preconnect"
+      href="https://fonts.gstatic.com"
+      crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet" />
+
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['"Plus Jakarta Sans"', "sans-serif"],
+              serif: ['"Playfair Display"', "serif"],
+            },
+          },
+        },
+      };
+    </script>
+
+    <!-- Custom Premium Styles for Neumorphism & Glassmorphism -->
+    <style>
+      :root {
+        --bg-color: #faf6f0;
+        --neu-light: #ffffff;
+        --neu-shadow: #e3dcd3;
+      }
+
+      body {
+        background-color: var(--bg-color);
+        overflow-x: hidden;
+      }
+
+      /* Neumorphic Flat Style */
+      .neu-flat {
+        background: #faf6f0;
+        box-shadow:
+          8px 8px 20px var(--neu-shadow),
+          -8px -8px 20px var(--neu-light);
+        transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+      }
+
+      .neu-flat:hover {
+        box-shadow:
+          12px 12px 28px var(--neu-shadow),
+          -12px -12px 28px var(--neu-light);
+        transform: translateY(-4px);
+      }
+
+      /* Neumorphic Pressed Style */
+      .neu-inset {
+        background: #faf6f0;
+        box-shadow:
+          inset 4px 4px 8px var(--neu-shadow),
+          inset -4px -4px 8px var(--neu-light);
+      }
+
+      /* Neumorphic Soft Circular Button */
+      .neu-button {
+        background: #faf6f0;
+        box-shadow:
+          5px 5px 12px var(--neu-shadow),
+          -5px -5px 12px var(--neu-light);
+        transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+      }
+
+      .neu-button:active {
+        box-shadow:
+          inset 3px 3px 6px var(--neu-shadow),
+          inset -3px -3px 6px var(--neu-light);
+      }
+
+      /* Real Glassmorphism Style */
+      .glass-panel {
+        background: rgba(255, 255, 255, 0.45);
+        backdrop-filter: blur(20px);
+        -webkit-backdrop-filter: blur(20px);
+        border: 1px solid rgba(255, 255, 255, 0.6);
+        box-shadow: 0 10px 30px rgba(184, 163, 150, 0.15);
+      }
+
+      .glass-card {
+        background: rgba(255, 255, 255, 0.25);
+        backdrop-filter: blur(14px);
+        -webkit-backdrop-filter: blur(14px);
+        border: 1px solid rgba(255, 255, 255, 0.5);
+        box-shadow: 0 8px 32px rgba(184, 163, 150, 0.1);
+        transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+      }
+
+      .glass-card:hover {
+        background: rgba(255, 255, 255, 0.45);
+        box-shadow: 0 15px 40px rgba(184, 163, 150, 0.2);
+        transform: translateY(-5px);
+      }
+
+      /* Smooth Floating Animation */
+      @keyframes float {
+        0%,
+        100% {
+          transform: translateY(0px) rotate(0deg);
+        }
+        50% {
+          transform: translateY(-15px) rotate(2deg);
+        }
+      }
+
+      @keyframes float-reverse {
+        0%,
+        100% {
+          transform: translateY(0px) rotate(0deg);
+        }
+        50% {
+          transform: translateY(12px) rotate(-2deg);
+        }
+      }
+
+      .animate-float-slow {
+        animation: float 8s ease-in-out infinite;
+      }
+
+      .animate-float-rev {
+        animation: float-reverse 7s ease-in-out infinite;
+      }
+
+      /* Scroll Reveal Effect Base */
+      .scroll-reveal {
+        opacity: 0;
+        transform: translateY(30px);
+        transition:
+          opacity 0.8s ease-out,
+          transform 0.8s ease-out;
+      }
+
+      .scroll-reveal.active {
+        opacity: 1;
+        transform: translateY(0);
+      }
+
+      /* Custom Modern Scrollbar */
+      ::-webkit-scrollbar {
+        width: 8px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #faf6f0;
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #ebdcd2;
+        border-radius: 9999px;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: #ddc8bc;
+      }
+    </style>
+  </head>
+  <body
+    class="text-zinc-800 antialiased selection:bg-rose-100 selection:text-rose-700">
+    <!-- PRELOADER SCREEN -->
+    <div
+      id="preloader"
+      class="fixed inset-0 z-[100] flex items-center justify-center bg-[#faf6f0] transition-opacity duration-700">
+      <div class="relative flex flex-col items-center">
+        <!-- Intersecting glass rings loader -->
+        <div class="relative w-24 h-24 mb-6">
+          <div
+            class="absolute inset-0 rounded-full border-4 border-rose-200/50 animate-pulse"></div>
+          <div
+            class="absolute inset-2 rounded-full border-4 border-t-rose-400 border-transparent animate-spin"></div>
+          <div
+            class="absolute inset-4 rounded-full border-4 border-b-purple-400 border-transparent animate-spin"
+            style="
+              animation-direction: reverse;
+              animation-duration: 1.5s;
+            "></div>
+        </div>
+        <h1
+          class="font-serif text-2xl tracking-widest text-zinc-700 animate-pulse">
+          DINDA SAFIRA
+        </h1>
+        <p
+          class="text-[10px] tracking-widest text-zinc-400 uppercase mt-2">
+          Psychology & Creative Content Strategy
+        </p>
+      </div>
+    </div>
+
+    <!-- AMBIENT FLOWING PASTEL GLOWS -->
+    <div
+      class="absolute top-0 left-0 w-full h-full overflow-hidden pointer-events-none z-0">
+      <div
+        class="absolute top-[10%] left-[-15%] w-[60vw] h-[60vw] rounded-full bg-rose-200/30 blur-[130px] animate-float-slow"></div>
+      <div
+        class="absolute top-[40%] right-[-10%] w-[50vw] h-[50vw] rounded-full bg-purple-200/25 blur-[120px] animate-float-rev"></div>
+      <div
+        class="absolute bottom-[15%] left-[10%] w-[45vw] h-[45vw] rounded-full bg-blue-100/25 blur-[110px] animate-float-slow"></div>
+      <div
+        class="absolute bottom-[-5%] right-[5%] w-[55vw] h-[55vw] rounded-full bg-amber-100/30 blur-[140px] animate-float-rev"></div>
+    </div>
+
+    <!-- STICKY GLASSMORPHISM NAVBAR -->
+    <nav
+      id="navbar"
+      class="fixed top-0 left-0 w-full z-50 transition-all duration-300 py-5">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div
+          class="glass-panel rounded-2xl px-6 py-4 flex items-center justify-between">
+          <!-- Brand Identity logo -->
+          <a
+            href="#home"
+            class="flex items-center gap-3 group">
+            <div
+              class="w-10 h-10 rounded-xl bg-gradient-to-tr from-rose-300 via-pink-200 to-purple-300 p-[1.5px] shadow-sm transform group-hover:scale-105 transition-all">
+              <div
+                class="w-full h-full bg-[#faf6f0] rounded-[10px] flex items-center justify-center font-serif text-lg font-bold text-rose-500">
+                D
+              </div>
+            </div>
+            <div>
+              <span
+                class="font-serif font-black tracking-widest text-zinc-800 text-sm sm:text-base block"
+                >Dinda Safira</span
+              >
+              <span
+                class="text-[9px] tracking-wider text-rose-400 uppercase font-bold block leading-none"
+                >Content, HR & Psychology</span
+              >
+            </div>
+          </a>
+
+          <!-- Desktop Navigation Menu -->
+          <div
+            class="hidden lg:flex items-center gap-8 text-sm font-medium text-zinc-600">
+            <a
+              href="#home"
+              class="hover:text-rose-500 transition-colors nav-link"
+              data-i18n="nav_home"
+              >Beranda</a
+            >
+            <a
+              href="#about"
+              class="hover:text-rose-500 transition-colors nav-link"
+              data-i18n="nav_about"
+              >Tentang</a
+            >
+            <a
+              href="#journey"
+              class="hover:text-rose-500 transition-colors nav-link"
+              data-i18n="nav_journey"
+              >Pengalaman</a
+            >
+            <a
+              href="#tools"
+              class="hover:text-rose-500 transition-colors nav-link"
+              data-i18n="nav_tools"
+              >Alat Kerja</a
+            >
+            <a
+              href="#projects"
+              class="hover:text-rose-500 transition-colors nav-link"
+              data-i18n="nav_projects"
+              >Portofolio</a
+            >
+            <a
+              href="#contact"
+              class="hover:text-rose-500 transition-colors nav-link"
+              data-i18n="nav_contact"
+              >Kontak</a
+            >
+          </div>
+
+          <!-- Language Toggler and Mobile Menu Button -->
+          <div class="flex items-center gap-4">
+            <!-- Premium Language Switcher -->
+            <div
+              class="bg-white/50 p-1 rounded-xl border border-white/80 flex shadow-sm">
+              <button
+                id="btn-lang-id"
+                onclick="setLanguage('id')"
+                class="px-3 py-1 text-xs font-bold rounded-lg transition-all bg-gradient-to-r from-rose-300 to-rose-400 text-white shadow">
+                ID
+              </button>
+              <button
+                id="btn-lang-en"
+                onclick="setLanguage('en')"
+                class="px-3 py-1 text-xs font-bold rounded-lg transition-all text-zinc-500 hover:text-zinc-800">
+                EN
+              </button>
+            </div>
+
+            <!-- Hamburger Button for mobile -->
+            <button
+              id="btn-mobile-menu"
+              class="lg:hidden p-2 text-zinc-700 hover:text-rose-500 outline-none transition-colors">
+              <svg
+                class="w-6 h-6"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24">
+                <path
+                  id="hamburger-icon"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M4 6h16M4 12h16M4 18h16" />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Mobile Navigation Menu -->
+      <div
+        id="mobile-menu"
+        class="hidden lg:hidden px-4 mt-2">
+        <div
+          class="glass-panel rounded-2xl p-6 flex flex-col gap-4 text-zinc-700 font-semibold text-center text-sm shadow-xl">
+          <a
+            href="#home"
+            class="py-2 hover:text-rose-500 transition-colors"
+            onclick="toggleMobileMenu()"
+            data-i18n="nav_home"
+            >Beranda</a
+          >
+          <a
+            href="#about"
+            class="py-2 hover:text-rose-500 transition-colors"
+            onclick="toggleMobileMenu()"
+            data-i18n="nav_about"
+            >Tentang</a
+          >
+          <a
+            href="#journey"
+            class="py-2 hover:text-rose-500 transition-colors"
+            onclick="toggleMobileMenu()"
+            data-i18n="nav_journey"
+            >Pengalaman</a
+          >
+          <a
+            href="#tools"
+            class="py-2 hover:text-rose-500 transition-colors"
+            onclick="toggleMobileMenu()"
+            data-i18n="nav_tools"
+            >Alat Kerja</a
+          >
+          <a
+            href="#projects"
+            class="py-2 hover:text-rose-500 transition-colors"
+            onclick="toggleMobileMenu()"
+            data-i18n="nav_projects"
+            >Portofolio</a
+          >
+          <a
+            href="#contact"
+            class="py-2 hover:text-rose-500 transition-colors"
+            onclick="toggleMobileMenu()"
+            data-i18n="nav_contact"
+            >Kontak</a
+          >
+        </div>
+      </div>
+    </nav>
+
+    <!-- 1. HERO SECTION -->
+    <section
+      id="home"
+      class="relative z-10 min-h-screen pt-32 pb-20 flex items-center px-4 max-w-7xl mx-auto">
+      <div
+        class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center w-full">
+        <!-- Left Grid: Textual Headlines -->
+        <div
+          class="lg:col-span-7 space-y-8 order-2 lg:order-1 text-center lg:text-left">
+          <div
+            class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full glass-card border-rose-300/30 text-rose-500 text-xs font-semibold tracking-wider uppercase shadow-sm">
+            <span
+              class="w-2 h-2 rounded-full bg-rose-400 animate-pulse"></span>
+            <span data-i18n="hero_badge"
+              >Psychology & HR Enthusiast</span
+            >
+          </div>
+
+          <div class="space-y-4">
+            <h1
+              class="font-serif text-4xl sm:text-6xl lg:text-7xl tracking-tight leading-tight text-zinc-900 font-bold">
+              Dinda Safira
+              <span class="text-rose-400 font-normal italic"
+                >Wardah, S.Psi</span
+              >
+            </h1>
+            <h2
+              class="text-xl sm:text-2xl lg:text-3xl font-light text-zinc-600 tracking-wide font-sans"
+              data-i18n="hero_headline">
+              Content Creator, Social Media Specialist & HR
+              Enthusiast
+            </h2>
+          </div>
+
+          <p
+            class="text-sm sm:text-base text-zinc-500 max-w-xl mx-auto lg:mx-0 leading-relaxed font-light"
+            data-i18n="hero_desc">
+            Memadukan psikologi audiens dengan rekayasa
+            konten media sosial kreatif. Ahli dalam
+            merancang strategi digital yang adaptif terhadap
+            dinamika algoritma, rekrutmen internal, dan
+            employer branding berbasis data perilaku
+            (audience behavior).
+          </p>
+
+          <!-- CTA Action Button Links -->
+          <div
+            class="flex flex-wrap items-center justify-center lg:justify-start gap-5 pt-4">
+            <a
+              href="#projects"
+              class="px-8 py-4 rounded-2xl font-bold bg-gradient-to-r from-rose-300 via-pink-400 to-purple-300 text-white hover:opacity-95 shadow-[0_4px_20px_rgba(251,113,133,0.3)] transition-all transform hover:-translate-y-1 flex items-center gap-2 text-sm"
+              data-i18n="hero_cta_work">
+              Lihat Portofolio
+            </a>
+            <a
+              href="resume_dinda_safira_wardah.html"
+              download=""
+              class="px-8 py-4 rounded-2xl font-bold neu-button text-zinc-700 hover:text-rose-500 transition-all transform hover:-translate-y-1 text-sm"
+              data-i18n="hero_cta_contact">
+              Hubungi Saya
+            </a>
+          </div>
+
+          <!-- Floating Network Accounts -->
+          <div
+            class="flex items-center justify-center lg:justify-start gap-4 pt-6 text-zinc-500">
+            <span
+              class="text-xs font-medium tracking-wider uppercase"
+              data-i18n="hero_networks"
+              >Hubungkan:</span
+            >
+            <a
+              href="https://www.linkedin.com/in/dinda-safira-wardah"
+              target="_blank"
+              class="p-2 bg-white/40 rounded-xl hover:text-rose-500 hover:bg-white transition-all shadow-sm">
+              <svg
+                class="w-5 h-5"
+                fill="currentColor"
+                viewBox="0 0 24 24">
+                <path
+                  d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
+              </svg>
+            </a>
+            <a
+              href="https://www.instagram.com/dindasafirawr"
+              target="_blank"
+              class="p-2 bg-white/40 rounded-xl hover:text-rose-500 hover:bg-white transition-all shadow-sm">
+              <svg
+                class="w-5 h-5"
+                fill="currentColor"
+                viewBox="0 0 24 24">
+                <path
+                  d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right Grid: Dominate Visual Image Representation -->
+        <div
+          class="lg:col-span-5 relative flex justify-center order-1 lg:order-2">
+          <!-- Outer floating decorative background frames -->
+          <div
+            class="absolute -top-4 -left-4 w-72 h-72 bg-rose-200/40 rounded-full blur-2xl animate-pulse"></div>
+          <div
+            class="absolute -bottom-6 -right-6 w-80 h-80 bg-purple-200/40 rounded-full blur-2xl animate-pulse"></div>
+
+          <!-- Main Aesthetic Framed Photo of Dinda Safira Wardah -->
+          <div
+            class="relative w-full max-w-sm aspect-[3/4] rounded-[40px] overflow-hidden bg-[#ebdcd2] p-3 shadow-[15px_15px_40px_rgba(227,220,211,0.6),-15px_-15px_40px_rgba(255,255,255,0.8)] border border-white/50">
+            <div
+              class="w-full h-full rounded-[32px] overflow-hidden relative">
+              <!-- Portrait model photo symbolizing Dinda Safira Wardah -->
+              <img
+                src="img/1-1.jpeg"
+                alt="Dinda Safira Wardah, S.Psi"
+                class="w-full h-full object-cover object-center transform hover:scale-105 transition-all duration-700" />
+
+              <!-- Floating Glass Interactive Card overlay on image -->
+              <div
+                class="absolute bottom-4 left-4 right-4 glass-card rounded-2xl p-4 flex items-center gap-3">
+                <div
+                  class="w-10 h-10 rounded-xl bg-rose-400 flex items-center justify-center text-white">
+                  <svg
+                    class="w-5 h-5"
+                    fill="none"
+                    stroke="currentColor"
+                    viewBox="0 0 24 24">
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                      d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138z" />
+                  </svg>
+                </div>
+                <div>
+                  <h4
+                    class="text-xs font-bold text-black"
+                    data-i18n="hero_overlay_stat">
+                    Sarjana Psikologi
+                  </h4>
+                  <p
+                    class="text-[9px] text-black uppercase tracking-widest"
+                    data-i18n="hero_overlay_desc">
+                    IPK 3.54 | Universitas Mercu Buana
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. ABOUT ME SECTION -->
+    <section
+      id="about"
+      class="relative z-10 py-24 bg-[#faf6f0]/70 border-t border-white/40">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div
+          class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+          <!-- Portrait Image Frame aesthetic on left side -->
+          <div
+            class="lg:col-span-5 flex justify-center relative">
+            <!-- Elegant visual overlapping frames -->
+            <div
+              class="absolute -top-6 -right-6 w-48 h-48 bg-purple-100 rounded-3xl -rotate-6 shadow-md -z-10"></div>
+            <div
+              class="absolute -bottom-6 -left-6 w-48 h-48 bg-rose-100 rounded-3xl rotate-12 shadow-md -z-10"></div>
+
+            <div
+              class="w-full max-w-sm aspect-square rounded-[35px] overflow-hidden p-3 bg-[#faf6f0] shadow-xl border border-white/80">
+              <img
+                src="img/2.jpg"
+                alt="Dinda editorial studio photo"
+                class="w-full h-full object-cover rounded-[24px]" />
+            </div>
+          </div>
+
+          <!-- Text Bio Info column on right side -->
+          <div
+            class="lg:col-span-7 space-y-8 scroll-reveal">
+            <div class="space-y-3">
+              <span
+                class="text-rose-400 font-bold uppercase text-xs tracking-widest block"
+                data-i18n="about_badge"
+                >KENALI SAYA LEBIH DEKAT</span
+              >
+              <h2
+                class="font-serif text-3xl sm:text-5xl font-black text-zinc-900"
+                data-i18n="about_title">
+                Menghubungkan Psikologi, Media Sosial & HR
+              </h2>
+              <div class="w-16 h-[2px] bg-rose-300"></div>
+            </div>
+
+            <div
+              class="text-zinc-600 leading-relaxed font-light space-y-4 text-sm sm:text-base">
+              <p data-i18n="about_p1">
+                Halo! Saya Dinda Safira Wardah, S.Psi,
+                lulusan Psikologi dengan minat dan keahlian
+                mendalam di bidang pembuatan konten,
+                manajemen media sosial, serta pengelolaan
+                sumber daya manusia (*HR Generalist
+                Enthusiast*). Latar belakang psikologi saya
+                memberikan keunggulan kompetitif dalam
+                menganalisis perilaku audiens, menyaring
+                kecocokan karakter kandidat, menyusun
+                laporan asesmen komprehensif, dan melahirkan
+                konsep komunikasi korporat yang berpusat
+                pada keterikatan tulus (*employer
+                branding*).
+              </p>
+              <p data-i18n="about_p2">
+                Skripsi saya yang berfokus pada dampak
+                psikologis media sosial (*Doomscrolling &
+                Kecemasan*) mendukung ketertarikan mendalam
+                saya pada *Talent Acquisition*, rekrutmen
+                berbasis kompetensi, dan pengembangan
+                strategi kampanye digital kreatif yang
+                humanis. Saya berdedikasi untuk terus
+                berinovasi dalam mengoptimalkan potensi
+                talenta internal sekaligus memperkuat visual
+                branding organisasi.
+              </p>
+            </div>
+
+            <!-- Mini numerical metrics counters (Neumorphic) -->
+            <div class="grid grid-cols-3 gap-4 pt-4">
+              <div
+                class="neu-flat p-4 rounded-2xl text-center">
+                <h3
+                  class="font-serif text-2xl sm:text-4xl text-rose-400 font-black">
+                  1+
+                </h3>
+                <p
+                  class="text-[10px] sm:text-xs text-zinc-500 font-medium uppercase mt-1"
+                  data-i18n="about_stat_1">
+                  Tahun Pengalaman Profesional
+                </p>
+              </div>
+              <div
+                class="neu-flat p-4 rounded-2xl text-center">
+                <h3
+                  class="font-serif text-2xl sm:text-4xl text-purple-400 font-black">
+                  10+
+                </h3>
+                <p
+                  class="text-[10px] sm:text-xs text-zinc-500 font-medium uppercase mt-1"
+                  data-i18n="about_stat_2">
+                  Konten Kampanye Kreatif
+                </p>
+              </div>
+              <div
+                class="neu-flat p-4 rounded-2xl text-center">
+                <h3
+                  class="font-serif text-2xl sm:text-4xl text-blue-400 font-black">
+                  3.54
+                </h3>
+                <p
+                  class="text-[10px] sm:text-xs text-zinc-500 font-medium uppercase mt-1"
+                  data-i18n="about_stat_3">
+                  IPK Akademik (S.Psi)
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. MY JOURNEY SECTION -->
+    <section
+      id="journey"
+      class="relative z-10 py-24 bg-[#faf6f0] border-t border-white/40">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div
+          class="text-center max-w-2xl mx-auto mb-16 space-y-4">
+          <span
+            class="text-rose-400 font-bold uppercase text-xs tracking-widest block"
+            data-i18n="journey_badge"
+            >REKAM JEJAK KARIR & ORGANISASI</span
+          >
+          <h2
+            class="font-serif text-3xl sm:text-5xl font-black text-zinc-900"
+            data-i18n="journey_title">
+            Perjalanan Profesional
+          </h2>
+          <div
+            class="w-16 h-[2px] bg-rose-300 mx-auto"></div>
+        </div>
+
+        <!-- Interaktif vertical timeline design -->
+        <div
+          class="relative border-l-2 border-rose-200/50 ml-4 sm:ml-8 space-y-12">
+          <!-- Experience Item 1 -->
+          <div class="relative pl-8 group scroll-reveal">
+            <!-- Glowing Node Indicator -->
+            <div
+              class="absolute -left-[9px] top-1 w-4 h-4 rounded-full bg-[#faf6f0] border-2 border-rose-400 flex items-center justify-center group-hover:bg-rose-400 group-hover:scale-110 transition-all shadow">
+              <div
+                class="w-1.5 h-1.5 rounded-full bg-rose-400 group-hover:bg-white"></div>
+            </div>
+
+            <div class="glass-card p-6 sm:p-8 rounded-3xl">
+              <div
+                class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-4">
+                <div>
+                  <span
+                    class="text-xs font-bold text-rose-500 uppercase tracking-widest block mb-1"
+                    >Mei 2025 - Mei 2026</span
+                  >
+                  <h3
+                    class="font-serif text-xl sm:text-2xl font-black text-zinc-900"
+                    data-i18n="j_pos_1">
+                    Social Media & Content Creator
+                    Specialist
+                  </h3>
+                </div>
+                <span
+                  class="inline-flex self-start sm:self-center px-4 py-1.5 rounded-full bg-rose-100/50 text-rose-600 text-xs font-bold border border-rose-200/40">
+                  Biro Alumni Universitas Mercu Buana
+                </span>
+              </div>
+              <p
+                class="text-zinc-600 font-light text-sm leading-relaxed mb-4"
+                data-i18n="j_desc_1">
+                Merancang strategi konten kreatif harian
+                secara end-to-end (Canva & CapCut) untuk
+                menaikkan brand awareness dan interaksi
+                audiens pada akun resmi biro. Bertindak
+                langsung sebagai video talent utama, tim
+                dokumentasi, serta memandu jalannya
+                sosialisasi program magang harian dan
+                lowongan kerja. Berkolaborasi lintas divisi
+                demi memastikan konsistensi visual branding.
+              </p>
+              <div
+                class="flex flex-wrap gap-2 text-xs font-bold text-rose-500">
+                <span
+                  class="px-3 py-1 bg-white/40 rounded-lg border border-white"
+                  >Public Speaking (MC)</span
+                >
+                <span
+                  class="px-3 py-1 bg-white/40 rounded-lg border border-white"
+                  >End-to-End Production</span
+                >
+                <span
+                  class="px-3 py-1 bg-white/40 rounded-lg border border-white"
+                  >Employer Branding</span
+                >
+              </div>
+            </div>
+          </div>
+
+          <!-- Experience Item 2 (NEW: Staff Psikologi Intern) -->
+          <div class="relative pl-8 group scroll-reveal">
+            <!-- Glowing Node Indicator -->
+            <div
+              class="absolute -left-[9px] top-1 w-4 h-4 rounded-full bg-[#faf6f0] border-2 border-emerald-400 flex items-center justify-center group-hover:bg-emerald-400 group-hover:scale-110 transition-all shadow">
+              <div
+                class="w-1.5 h-1.5 rounded-full bg-emerald-400 group-hover:bg-white"></div>
+            </div>
+
+            <div class="glass-card p-6 sm:p-8 rounded-3xl">
+              <div
+                class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-4">
+                <div>
+                  <span
+                    class="text-xs font-bold text-emerald-500 uppercase tracking-widest block mb-1"
+                    >Desember 2024 - Februari 2025</span
+                  >
+                  <h3
+                    class="font-serif text-xl sm:text-2xl font-black text-zinc-900"
+                    data-i18n="j_pos_new">
+                    Staff Psikologi Intern
+                  </h3>
+                </div>
+                <span
+                  class="inline-flex self-start sm:self-center px-4 py-1.5 rounded-full bg-emerald-100/50 text-emerald-600 text-xs font-bold border border-emerald-200/40">
+                  Biro Psikologi Assesment Indonesia & Smile
+                  Consulting Indonesia
+                </span>
+              </div>
+              <p
+                class="text-zinc-600 font-light text-sm leading-relaxed mb-4"
+                data-i18n="j_desc_new">
+                Mengelola seleksi awal kandidat (screening &
+                CV filtration) untuk posisi Psikolog dan
+                Staf Psikologi guna memverifikasi kompetensi
+                yang sesuai. Melakukan proses interview
+                kompetensi terpadu (mandiri & panel) untuk
+                perusahaan klien dan internal biro, menyusun
+                laporan hasil wawancara (interview report)
+                serta laporan observasi psikodiagnostik yang
+                komprehensif, menginisiasi kemitraan sekolah
+                (school visit), serta memproduksi artikel
+                marketing edukasi psikologi berbasis riset.
+              </p>
+              <div
+                class="flex flex-wrap gap-2 text-xs font-bold text-emerald-600">
+                <span
+                  class="px-3 py-1 bg-white/40 rounded-lg border border-white"
+                  >Sourcing & Screening</span
+                >
+                <span
+                  class="px-3 py-1 bg-white/40 rounded-lg border border-white"
+                  >Competency Interview (BEI)</span
+                >
+                <span
+                  class="px-3 py-1 bg-white/40 rounded-lg border border-white"
+                  >Psychological Assessment</span
+                >
+                <span
+                  class="px-3 py-1 bg-white/40 rounded-lg border border-white"
+                  >Content Marketing</span
+                >
+              </div>
+            </div>
+          </div>
+
+          <!-- Experience Item 3 -->
+          <div class="relative pl-8 group scroll-reveal">
+            <!-- Glowing Node Indicator -->
+            <div
+              class="absolute -left-[9px] top-1 w-4 h-4 rounded-full bg-[#faf6f0] border-2 border-purple-400 flex items-center justify-center group-hover:bg-purple-400 group-hover:scale-110 transition-all shadow">
+              <div
+                class="w-1.5 h-1.5 rounded-full bg-purple-400 group-hover:bg-white"></div>
+            </div>
+
+            <div class="glass-card p-6 sm:p-8 rounded-3xl">
+              <div
+                class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-4">
+                <div>
+                  <span
+                    class="text-xs font-bold text-purple-500 uppercase tracking-widest block mb-1"
+                    >Desember 2024 - Mei 2025</span
+                  >
+                  <h3
+                    class="font-serif text-xl sm:text-2xl font-black text-zinc-900"
+                    data-i18n="j_pos_2">
+                    Lead of Brand Ambassador
+                  </h3>
+                </div>
+                <span
+                  class="inline-flex self-start sm:self-center px-4 py-1.5 rounded-full bg-purple-100/50 text-purple-600 text-xs font-bold border border-purple-200/40">
+                  Ruang Psikologi Indonesia
+                </span>
+              </div>
+              <p
+                class="text-zinc-600 font-light text-sm leading-relaxed mb-4"
+                data-i18n="j_desc_2">
+                Memimpin dan mengoordinasikan tim Brand
+                Ambassador dalam eksekusi kampanye digital,
+                webinar, dan promosi platform. Menjadi
+                perwakilan utama (face of the brand)
+                sekaligus video talent edukasi psikologi dan
+                promosi layanan konseling & webinar.
+              </p>
+              <div
+                class="flex flex-wrap gap-2 text-xs font-bold text-purple-500">
+                <span
+                  class="px-3 py-1 bg-white/40 rounded-lg border border-white"
+                  >Team Leadership</span
+                >
+                <span
+                  class="px-3 py-1 bg-white/40 rounded-lg border border-white"
+                  >Face of The Brand</span
+                >
+                <span
+                  class="px-3 py-1 bg-white/40 rounded-lg border border-white"
+                  >Cooperative Liaison</span
+                >
+              </div>
+            </div>
+          </div>
+
+          <!-- Experience Item 4 -->
+          <div class="relative pl-8 group scroll-reveal">
+            <!-- Glowing Node Indicator -->
+            <div
+              class="absolute -left-[9px] top-1 w-4 h-4 rounded-full bg-[#faf6f0] border-2 border-blue-400 flex items-center justify-center group-hover:bg-blue-400 group-hover:scale-110 transition-all shadow">
+              <div
+                class="w-1.5 h-1.5 rounded-full bg-blue-400 group-hover:bg-white"></div>
+            </div>
+
+            <div class="glass-card p-6 sm:p-8 rounded-3xl">
+              <div
+                class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-4">
+                <div>
+                  <span
+                    class="text-xs font-bold text-blue-500 uppercase tracking-widest block mb-1"
+                    >Juli 2024</span
+                  >
+                  <h3
+                    class="font-serif text-xl sm:text-2xl font-black text-zinc-900"
+                    data-i18n="j_pos_3">
+                    Mentor & Public Speaker (KAP)
+                  </h3>
+                </div>
+                <span
+                  class="inline-flex self-start sm:self-center px-4 py-1.5 rounded-full bg-blue-100/50 text-blue-600 text-xs font-bold border border-blue-200/40">
+                  Panitia Kegiatan Awal Perkuliahan UMB
+                </span>
+              </div>
+              <p
+                class="text-zinc-600 font-light text-sm leading-relaxed mb-4"
+                data-i18n="j_desc_3">
+                Membimbing, mengoordinasikan tanggung jawab
+                manajemen waktu, dan mengarahkan ratusan
+                mahasiswa baru agar adaptif dengan
+                lingkungan perkuliahan. Memberikan
+                presentasi penting secara kondusif di depan
+                kelompok besar.
+              </p>
+              <div
+                class="flex flex-wrap gap-2 text-xs font-bold text-blue-500">
+                <span
+                  class="px-3 py-1 bg-white/40 rounded-lg border border-white"
+                  >Public Speaking</span
+                >
+                <span
+                  class="px-3 py-1 bg-white/40 rounded-lg border border-white"
+                  >Mentorship</span
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. TOOLS KIT SECTION -->
+    <section
+      id="tools"
+      class="relative z-10 py-24 bg-[#faf6f0]/70 border-t border-white/40">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div
+          class="text-center max-w-2xl mx-auto mb-16 space-y-4">
+          <span
+            class="text-rose-400 font-bold uppercase text-xs tracking-widest block"
+            data-i18n="tools_badge"
+            >SENJATA KREATIF & OPERASIONAL</span
+          >
+          <h2
+            class="font-serif text-3xl sm:text-5xl font-black text-zinc-900"
+            data-i18n="tools_title">
+            Perangkat & Keahlian Teknis
+          </h2>
+          <div
+            class="w-16 h-[2px] bg-rose-300 mx-auto"></div>
+        </div>
+
+        <div
+          class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <!-- Tool Card 1 -->
+          <div
+            class="neu-flat p-8 rounded-[30px] flex flex-col justify-between">
+            <div>
+              <div
+                class="flex items-center justify-between mb-6">
+                <!-- CapCut SVG Icon representation -->
+                <div
+                  class="w-12 h-12 rounded-2xl bg-[#00c4cc] flex items-center justify-center text-white font-bold text-lg shadow-sm">
+                  CC
+                </div>
+                <span
+                  class="text-xs font-bold text-cyan-500 uppercase tracking-wider"
+                  >Video Editor</span
+                >
+              </div>
+              <h3
+                class="font-serif text-xl font-bold text-zinc-800 mb-2">
+                CapCut
+              </h3>
+              <p
+                class="text-xs text-zinc-500 font-light leading-relaxed"
+                data-i18n="tool_desc_1">
+                Memproduksi konten video pendek yang
+                dinamis, melakukan transisi mulus, mengelola
+                sinkronisasi audio, grading warna, serta
+                pengeditan video informatif.
+              </p>
+            </div>
+          </div>
+
+          <!-- Tool Card 2 -->
+          <div
+            class="neu-flat p-8 rounded-[30px] flex flex-col justify-between">
+            <div>
+              <div
+                class="flex items-center justify-between mb-6">
+                <!-- Canva representation -->
+                <div
+                  class="w-12 h-12 rounded-2xl bg-indigo-500 flex items-center justify-center text-white font-bold text-lg shadow-sm">
+                  C
+                </div>
+                <span
+                  class="text-xs font-bold text-indigo-500 uppercase tracking-wider"
+                  >Graphic Design</span
+                >
+              </div>
+              <h3
+                class="font-serif text-xl font-bold text-zinc-800 mb-2">
+                Canva
+              </h3>
+              <p
+                class="text-xs text-zinc-500 font-light leading-relaxed"
+                data-i18n="tool_desc_2">
+                Mendesain poster promosi acara, pamflet
+                lowongan kerja harian, infografis edukatif
+                berbasis ilmu psikologi, dan mengurasi tata
+                letak visual branding.
+              </p>
+            </div>
+          </div>
+
+          <!-- Tool Card 3 -->
+          <div
+            class="neu-flat p-8 rounded-[30px] flex flex-col justify-between">
+            <div>
+              <div
+                class="flex items-center justify-between mb-6">
+                <!-- HR & Assessment representation -->
+                <div
+                  class="w-12 h-12 rounded-2xl bg-gradient-to-tr from-emerald-500 to-teal-400 flex items-center justify-center text-white font-bold text-lg shadow-sm">
+                  HR
+                </div>
+                <span
+                  class="text-xs font-bold text-emerald-500 uppercase tracking-wider"
+                  >Recruitment & Assessment</span
+                >
+              </div>
+              <h3
+                class="font-serif text-xl font-bold text-zinc-800 mb-2">
+                ATS & Interview Systems
+              </h3>
+              <p
+                class="text-xs text-zinc-500 font-light leading-relaxed"
+                data-i18n="tool_desc_hr">
+                Melakukan screening CV kandidat, teknik
+                wawancara berbasis kompetensi (BEI),
+                menyusun laporan interview profesional,
+                koordinasi platform ATS, serta asesmen
+                psikodiagnostik.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. PORTFOLIO / PROJECTS SECTION -->
+    <section
+      id="projects"
+      class="relative z-10 py-24 bg-[#faf6f0] border-t border-white/40">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div
+          class="text-center max-w-2xl mx-auto mb-16 space-y-4">
+          <span
+            class="text-rose-400 font-bold uppercase text-xs tracking-widest block"
+            data-i18n="projects_badge"
+            >KARYA & REKAM JEJAK TERBAIK</span
+          >
+          <h2
+            class="font-serif text-3xl sm:text-5xl font-black text-zinc-900"
+            data-i18n="projects_title">
+            Galeri Proyek & Asesmen Pilihan
+          </h2>
+          <div
+            class="w-16 h-[2px] bg-rose-300 mx-auto"></div>
+        </div>
+
+        <div
+          class="flex flex-wrap justify-center gap-2 mb-12 bg-white/40 p-1.5 rounded-2xl border border-white max-w-2xl mx-auto shadow-sm">
+          <button
+            onclick="filterProjects('all')"
+            id="btn-filter-all"
+            class="px-5 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition-all bg-zinc-900 text-white shadow"
+            data-i18n="proj_filter_all">
+            Semua
+          </button>
+          <button
+            onclick="filterProjects('reels')"
+            id="btn-filter-reels"
+            class="px-5 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition-all text-zinc-600 hover:text-zinc-900"
+            data-i18n="proj_filter_reels">
+            Video Reels (Live)
+          </button>
+          <button
+            onclick="filterProjects('hr-assessment')"
+            id="btn-filter-hr-assessment"
+            class="px-5 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition-all text-zinc-600 hover:text-zinc-900"
+            data-i18n="proj_filter_hr">
+            HR & Assessment Case
+          </button>
+          <button
+            onclick="filterProjects('strategy')"
+            id="btn-filter-strategy"
+            class="px-5 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition-all text-zinc-600 hover:text-zinc-900"
+            data-i18n="proj_filter_strat">
+            Strategi Konten
+          </button>
+        </div>
+
+        <div
+          id="reels-grid-workspace"
+          class="project-card mb-16 hidden"
+          data-category="reels">
+          <div
+            class="glass-panel p-6 sm:p-8 rounded-[40px] border border-white/80 shadow-lg space-y-8">
+            <div
+              class="flex flex-col lg:flex-row items-center justify-between gap-6 border-b border-zinc-200/50 pb-6 text-center lg:text-left">
+              <div>
+                <span
+                  class="text-xs font-bold text-rose-500 uppercase tracking-wider block mb-2"
+                  data-i18n="reels_grid_badge"
+                  >Galeri Video Edukasi UMB Career & Mental
+                  Health</span
+                >
+                <h3
+                  class="font-serif text-2xl sm:text-3xl font-black text-zinc-900"
+                  data-i18n="reels_grid_title">
+                  Live Interactive Video Reels
+                </h3>
+              </div>
+              <p
+                class="text-xs text-zinc-500 max-w-md font-light leading-relaxed"
+                data-i18n="reels_grid_desc">
+                Kumpulan konten video interaktif, edukasi
+                karir, tips wawancara, penulisan CV, dan
+                psikologi populer harian yang diproduksi
+                secara end-to-end.
+              </p>
+            </div>
+
+            <div
+              id="reels-grid-items"
+              class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8"></div>
+
+            <div
+              class="text-center pt-4"
+              id="btn-load-more-container">
+              <button
+                id="btn-load-more-reels"
+                onclick="loadMoreReels()"
+                class="px-8 py-3.5 rounded-2xl font-bold bg-white text-zinc-700 hover:text-rose-500 shadow-sm border border-zinc-200/60 transition-all neu-button text-sm">
+                <span data-i18n="btn_load_more"
+                  >Lihat Lainnya</span
+                >
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div
+          class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8"
+          id="projects-grid">
+          <div
+            class="project-card h-full flex flex-col justify-between"
+            data-category="hr-assessment">
+            <div
+              class="glass-card rounded-[32px] overflow-hidden group flex flex-col justify-between h-full">
+              <div
+                class="relative aspect-[4/3] overflow-hidden bg-emerald-100">
+                <img
+                  src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&q=80&w=800"
+                  alt="End-to-End Talent Acquisition Management"
+                  class="w-full h-full object-cover transform group-hover:scale-105 transition-all duration-700" />
+                <span
+                  class="absolute top-4 left-4 px-3 py-1 bg-white/80 backdrop-blur-md rounded-full text-[10px] font-bold text-zinc-700 uppercase tracking-widest"
+                  >HR & Assessment</span
+                >
+              </div>
+              <div class="p-6 sm:p-8">
+                <h3
+                  class="font-serif text-xl sm:text-2xl font-bold text-zinc-900 group-hover:text-emerald-600 transition-colors">
+                  Talent Acquisition & Competency Screening
+                </h3>
+                <p
+                  class="text-zinc-500 text-xs sm:text-sm font-light mt-2 leading-relaxed"
+                  data-i18n="proj_desc_hr1">
+                  Bukti tata kelola seleksi awal (screening
+                  CV & sourcing) secara terintegrasi untuk
+                  posisi Psikolog dan Staf Psikologi guna
+                  memverifikasi kecocokan kompetensi
+                  kandidat.
+                </p>
+              </div>
+              <div
+                class="px-6 pb-6 pt-2 flex justify-between items-center border-t border-zinc-100/30">
+                <button
+                  onclick="openProjectModal('1')"
+                  class="text-xs font-bold text-emerald-600 hover:text-emerald-700 transition-colors flex items-center gap-1">
+                  <span data-i18n="proj_view_detail_hr"
+                    >Lihat Dokumen & Studi Kasus</span
+                  >
+                  <svg
+                    class="w-3 h-3"
+                    fill="none"
+                    stroke="currentColor"
+                    viewBox="0 0 24 24">
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                      d="M9 5l7 7m0 0l-7 7m7-7H3" />
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="project-card h-full flex flex-col justify-between"
+            data-category="hr-assessment">
+            <div
+              class="glass-card rounded-[32px] overflow-hidden group flex flex-col justify-between h-full">
+              <div
+                class="relative aspect-[4/3] overflow-hidden bg-emerald-100">
+                <img
+                  src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&q=80&w=800"
+                  alt="Psychodiagnostic Assessment Reporting"
+                  class="w-full h-full object-cover transform group-hover:scale-105 transition-all duration-700" />
+                <span
+                  class="absolute top-4 left-4 px-3 py-1 bg-white/80 backdrop-blur-md rounded-full text-[10px] font-bold text-zinc-700 uppercase tracking-widest"
+                  >HR & Assessment</span
+                >
+              </div>
+              <div class="p-6 sm:p-8">
+                <h3
+                  class="font-serif text-xl sm:text-2xl font-bold text-zinc-900 group-hover:text-emerald-600 transition-colors">
+                  Psychodiagnostic Reporting & Interview BEI
+                </h3>
+                <p
+                  class="text-zinc-500 text-xs sm:text-sm font-light mt-2 leading-relaxed"
+                  data-i18n="proj_desc_hr2">
+                  Penyusunan laporan hasil wawancara
+                  kompetensi (BEI) mandiri & panel, serta
+                  integrasi laporan observasi
+                  psikodiagnostik komprehensif bagi klien
+                  korporasi biro.
+                </p>
+              </div>
+              <div
+                class="px-6 pb-6 pt-2 flex justify-between items-center border-t border-zinc-100/30">
+                <button
+                  onclick="openProjectModal('2')"
+                  class="text-xs font-bold text-emerald-600 hover:text-emerald-700 transition-colors flex items-center gap-1">
+                  <span data-i18n="proj_view_detail_hr"
+                    >Lihat Dokumen & Studi Kasus</span
+                  >
+                  <svg
+                    class="w-3 h-3"
+                    fill="none"
+                    stroke="currentColor"
+                    viewBox="0 0 24 24">
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                      d="M9 5l7 7m0 0l-7 7m7-7H3" />
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="project-card h-full flex flex-col justify-between"
+            data-category="strategy">
+            <div
+              class="glass-card rounded-[32px] overflow-hidden group flex flex-col justify-between h-full">
+              <div
+                class="relative aspect-[4/3] overflow-hidden bg-purple-100">
+                <img
+                  src="https://images.unsplash.com/photo-1516062423079-7ca13cdc7f5a?auto=format&fit=crop&q=80&w=800"
+                  alt="Doomscrolling Research Representation"
+                  class="w-full h-full object-cover transform group-hover:scale-105 transition-all duration-700" />
+                <span
+                  class="absolute top-4 left-4 px-3 py-1 bg-white/80 backdrop-blur-md rounded-full text-[10px] font-bold text-zinc-700 uppercase tracking-widest"
+                  >Strategi</span
+                >
+              </div>
+              <div class="p-6 sm:p-8">
+                <h3
+                  class="font-serif text-xl sm:text-2xl font-bold text-zinc-900 group-hover:text-rose-500 transition-colors">
+                  Doomscrolling Visual Insight Campaign
+                </h3>
+                <p
+                  class="text-zinc-500 text-xs sm:text-sm font-light mt-2 leading-relaxed"
+                  data-i18n="proj_desc_3">
+                  Menerjemahkan riset skripsi ilmiah
+                  mengenai "Doomscrolling & Kecemasan" ke
+                  dalam rangkaian infografis interaktif
+                  berbasis data perilaku (audience behavior)
+                  yang humanis.
+                </p>
+              </div>
+              <div
+                class="px-6 pb-6 pt-2 flex justify-between items-center border-t border-zinc-100/30">
+                <button
+                  onclick="openProjectModal('3')"
+                  class="text-xs font-bold text-rose-500 hover:text-rose-600 transition-colors flex items-center gap-1">
+                  <span data-i18n="proj_view_detail"
+                    >Lihat Detail Strategi</span
+                  >
+                  <svg
+                    class="w-3 h-3"
+                    fill="none"
+                    stroke="currentColor"
+                    viewBox="0 0 24 24">
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                      d="M9 5l7 7m0 0l-7 7m7-7H3" />
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section
+      id="contact"
+      class="relative z-10 py-24 bg-[#faf6f0]/70 border-t border-white/40">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div
+          class="text-center max-w-2xl mx-auto mb-16 space-y-4">
+          <span
+            class="text-rose-400 font-bold uppercase text-xs tracking-widest block"
+            data-i18n="contact_badge"
+            >MARI BERKOLABORASI</span
+          >
+          <h2
+            class="font-serif text-3xl sm:text-5xl font-black text-zinc-900"
+            data-i18n="contact_title">
+            Hubungi Saya
+          </h2>
+          <div
+            class="w-16 h-[2px] bg-rose-300 mx-auto"></div>
+        </div>
+
+        <div
+          class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-stretch">
+          <div
+            class="lg:col-span-5 flex flex-col justify-between">
+            <div
+              class="glass-panel p-8 rounded-[35px] space-y-8 h-full flex flex-col justify-between">
+              <div class="space-y-6">
+                <h3
+                  class="font-serif text-2xl font-bold text-zinc-900"
+                  data-i18n="contact_intro_title">
+                  Mari kembangkan citra digital dan
+                  keterikatan audiens brand Anda
+                </h3>
+                <p
+                  class="text-zinc-500 font-light text-sm leading-relaxed"
+                  data-i18n="contact_intro_desc">
+                  Apakah Anda butuh kurasi estetika media
+                  sosial yang berbasis psikologi audiens,
+                  produksi video kreatif harian, atau
+                  penyusunan strategi branding digital
+                  korporat?
+                </p>
+              </div>
+
+              <div class="space-y-6">
+                <div class="flex items-center gap-4 group">
+                  <div
+                    class="w-12 h-12 rounded-xl bg-emerald-500/10 flex items-center justify-center text-emerald-500 border border-emerald-500/20 group-hover:bg-emerald-500 group-hover:text-white transition-all shadow-sm">
+                    <svg
+                      class="w-5 h-5"
+                      fill="none"
+                      stroke="currentColor"
+                      viewBox="0 0 24 24">
+                      <path
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke-width="2"
+                        d="M3 5a2 2 0 012-2h3.28a1 1 0 01.94.725l.548 2.2a1 1 0 01-.321.988l-1.305.98a10.582 10.582 0 004.872 4.872l.98-1.305a1 1 0 01.988-.321l2.2.548a1 1 0 01.725.94V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+                    </svg>
+                  </div>
+                  <div>
+                    <h4
+                      class="text-[10px] text-zinc-400 font-bold uppercase tracking-wider"
+                      data-i18n="contact_whatsapp_label">
+                      Hubungi WhatsApp
+                    </h4>
+                    <p
+                      class="text-sm font-bold text-zinc-700 hover:text-rose-500 transition-colors">
+                      +62 857-1108-6583
+                    </p>
+                  </div>
+                </div>
+
+                <div class="flex items-center gap-4 group">
+                  <div
+                    class="w-12 h-12 rounded-xl bg-rose-500/10 flex items-center justify-center text-rose-500 border border-rose-500/20 group-hover:bg-rose-500 group-hover:text-white transition-all shadow-sm">
+                    <svg
+                      class="w-5 h-5"
+                      fill="none"
+                      stroke="currentColor"
+                      viewBox="0 0 24 24">
+                      <path
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke-width="2"
+                        d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                    </svg>
+                  </div>
+                  <div>
+                    <h4
+                      class="text-[10px] text-zinc-400 font-bold uppercase tracking-wider"
+                      data-i18n="contact_email_label">
+                      Kirim Email Resmi
+                    </h4>
+                    <p
+                      class="text-sm font-bold text-zinc-700 hover:text-rose-500 transition-colors">
+                      dindasafiraw@gmail.com
+                    </p>
+                  </div>
+                </div>
+
+                <div class="flex items-center gap-4 group">
+                  <div
+                    class="w-12 h-12 rounded-xl bg-purple-500/10 flex items-center justify-center text-purple-500 border border-purple-500/20 group-hover:bg-purple-500 group-hover:text-white transition-all shadow-sm">
+                    <svg
+                      class="w-5 h-5"
+                      fill="none"
+                      stroke="currentColor"
+                      viewBox="0 0 24 24">
+                      <path
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke-width="2"
+                        d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                      <path
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke-width="2"
+                        d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                    </svg>
+                  </div>
+                  <div>
+                    <h4
+                      class="text-[10px] text-zinc-400 font-bold uppercase tracking-wider"
+                      data-i18n="contact_loc_label">
+                      Area Lokasi Kerja
+                    </h4>
+                    <p
+                      class="text-sm font-bold text-zinc-700"
+                      data-i18n="contact_loc_val">
+                      Ciledug, Tangerang / Remote
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <div
+                class="pt-8 border-t border-zinc-200/50 flex gap-4">
+                <a
+                  href="https://www.instagram.com/dindasafirawr"
+                  target="_blank"
+                  class="w-10 h-10 rounded-xl bg-white/40 flex items-center justify-center border border-white/60 text-zinc-500 hover:text-rose-500 transition-colors shadow-sm neu-button">
+                  IG
+                </a>
+                <a
+                  href="https://www.linkedin.com/in/dinda-safira-wardah"
+                  target="_blank"
+                  class="w-10 h-10 rounded-xl bg-white/40 flex items-center justify-center border border-white/60 text-zinc-500 hover:text-rose-500 transition-colors shadow-sm neu-button">
+                  LI
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-7">
+            <div
+              class="glass-panel p-8 rounded-[35px] shadow-lg">
+              <form
+                id="form-contact"
+                onsubmit="handleContactSubmit(event)"
+                class="space-y-6">
+                <div class="space-y-2">
+                  <label
+                    class="text-[10px] font-bold text-zinc-500 uppercase tracking-widest block"
+                    data-i18n="form_name"
+                    >Nama Lengkap</label
+                  >
+                  <input
+                    type="text"
+                    id="form-input-name"
+                    required
+                    placeholder="Dian Sastrowardoyo"
+                    class="w-full bg-[#faf6f0] border border-white/80 focus:border-rose-300 rounded-2xl py-3.5 px-4 text-sm text-zinc-800 outline-none neu-inset transition-colors" />
+                </div>
+
+                <div class="space-y-2">
+                  <label
+                    class="text-[10px] font-bold text-zinc-500 uppercase tracking-widest block"
+                    data-i18n="form_email"
+                    >Alamat Email</label
+                  >
+                  <input
+                    type="email"
+                    id="form-input-email"
+                    required
+                    placeholder="dian@mahakarya.com"
+                    class="w-full bg-[#faf6f0] border border-white/80 focus:border-rose-300 rounded-2xl py-3.5 px-4 text-sm text-zinc-800 outline-none neu-inset transition-colors" />
+                </div>
+
+                <div class="space-y-2">
+                  <label
+                    class="text-[10px] font-bold text-zinc-500 uppercase tracking-widest block"
+                    data-i18n="form_message"
+                    >Pesan Kolaborasi / Ide Kampanye</label
+                  >
+                  <textarea
+                    id="form-input-message"
+                    rows="5"
+                    required
+                    placeholder="Ceritakan tentang visi brand Anda atau kampanye kreatif yang ingin diwujudkan..."
+                    class="w-full bg-[#faf6f0] border border-white/80 focus:border-rose-300 rounded-2xl py-3.5 px-4 text-sm text-zinc-800 outline-none neu-inset transition-colors resize-none"></textarea>
+                </div>
+
+                <button
+                  type="submit"
+                  id="btn-submit-form"
+                  class="w-full py-4 rounded-2xl font-bold bg-gradient-to-r from-rose-300 via-pink-400 to-purple-300 hover:opacity-95 text-white shadow-md transition-all transform hover:-translate-y-0.5 flex items-center justify-center gap-2 text-sm">
+                  <span data-i18n="form_submit_btn"
+                    >Kirim Pesan Kolaborasi</span
+                  >
+                  <svg
+                    class="w-4 h-4"
+                    fill="none"
+                    stroke="currentColor"
+                    viewBox="0 0 24 24">
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                      d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8" />
+                  </svg>
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer
+      class="relative z-10 bg-[#faf6f0] border-t border-white/40 py-12 text-center">
+      <div
+        class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
+        <div class="flex items-center justify-center gap-3">
+          <div
+            class="w-8 h-8 rounded-lg bg-gradient-to-tr from-rose-300 to-rose-400 p-[1px] flex items-center justify-center">
+            <div
+              class="w-full h-full bg-[#faf6f0] rounded-[7px] flex items-center justify-center font-serif text-sm font-bold text-rose-500">
+              D
+            </div>
+          </div>
+          <span
+            class="font-serif font-black text-zinc-800 tracking-widest text-sm uppercase"
+            >DINDA SAFIRA</span
+          >
+        </div>
+
+        <p
+          class="text-xs text-zinc-400 font-light leading-relaxed max-w-sm mx-auto">
+          © 2026 Dinda Safira Wardah, S.Psi. Desain
+          Neumorphism & Glassmorphism yang estetik dan
+          minimalis.
+        </p>
+      </div>
+    </footer>
+
+    <div
+      id="project-modal"
+      class="fixed inset-0 z-50 flex items-center justify-center p-4 bg-zinc-900/40 backdrop-blur-md hidden opacity-0 transition-opacity duration-300">
+      <div
+        class="glass-panel w-full max-w-2xl rounded-3xl p-6 sm:p-8 space-y-6 relative shadow-2xl transform scale-95 transition-transform duration-300"
+        id="project-modal-content">
+        <button
+          onclick="closeProjectModal()"
+          class="absolute top-4 right-4 w-10 h-10 rounded-full bg-[#faf6f0] flex items-center justify-center border border-white text-zinc-400 hover:text-zinc-800 transition-colors shadow-sm neu-button outline-none">
+          ✕
+        </button>
+
+        <div class="space-y-2">
+          <span
+            id="modal-category"
+            class="text-[10px] font-bold text-rose-500 uppercase tracking-widest block"
+            >Kategori</span
+          >
+          <h3
+            id="modal-title"
+            class="font-serif text-2xl sm:text-3xl font-black text-zinc-900">
+            Judul Proyek
+          </h3>
+        </div>
+
+        <div
+          class="aspect-video w-full rounded-2xl overflow-hidden bg-rose-50 border border-white/80">
+          <img
+            id="modal-image"
+            src=""
+            alt="Project Visual"
+            class="w-full h-full object-cover" />
+        </div>
+
+        <div
+          class="p-5 bg-[#faf6f0] rounded-2xl border border-white/80 neu-inset">
+          <h4
+            class="text-[10px] font-bold text-zinc-500 uppercase tracking-wider mb-3"
+            id="modal-impact-label"
+            data-i18n="modal_impact">
+            Metrik Dampak Kampanye
+          </h4>
+          <div class="grid grid-cols-3 gap-3">
+            <div
+              class="text-center p-2 rounded-xl bg-white/40">
+              <div
+                class="text-[9px] text-zinc-400 uppercase font-bold"
+                id="modal-stat1-label">
+                Stat 1
+              </div>
+              <div
+                class="text-sm sm:text-base font-extrabold text-rose-500 mt-1"
+                id="modal-stat1-val">
+                Value 1
+              </div>
+            </div>
+            <div
+              class="text-center p-2 rounded-xl bg-white/40">
+              <div
+                class="text-[9px] text-zinc-400 uppercase font-bold"
+                id="modal-stat2-label">
+                Stat 2
+              </div>
+              <div
+                class="text-sm sm:text-base font-extrabold text-purple-500 mt-1"
+                id="modal-stat2-val">
+                Value 2
+              </div>
+            </div>
+            <div
+              class="text-center p-2 rounded-xl bg-white/40">
+              <div
+                class="text-[9px] text-zinc-400 uppercase font-bold"
+                id="modal-stat3-label">
+                Stat 3
+              </div>
+              <div
+                class="text-sm sm:text-base font-extrabold text-blue-500 mt-1"
+                id="modal-stat3-val">
+                Value 3
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="space-y-2">
+          <h4
+            class="text-xs font-bold text-zinc-800 uppercase tracking-wider"
+            id="modal-strategy-label"
+            data-i18n="modal_strategy_deep">
+            Ulasan Strategis Kampanye
+          </h4>
+          <p
+            id="modal-details"
+            class="text-xs sm:text-sm text-zinc-500 font-light leading-relaxed">
+            Deskripsi detail strategi...
+          </p>
+        </div>
+
+        <button
+          onclick="closeProjectModal()"
+          class="w-full py-3 rounded-2xl font-bold bg-gradient-to-r from-rose-300 via-pink-400 to-purple-300 text-white text-xs shadow-md hover:opacity-95 transition-all">
+          Tutup Detail Rekam Jejak
+        </button>
+      </div>
+    </div>
+
+    <div
+      id="success-toast"
+      class="fixed inset-0 z-50 flex items-center justify-center p-4 bg-zinc-900/40 backdrop-blur-md hidden opacity-0 transition-opacity duration-300">
+      <div
+        class="glass-panel w-full max-w-md rounded-3xl p-8 text-center space-y-6 relative shadow-2xl">
+        <div
+          class="w-16 h-16 rounded-full bg-emerald-500/10 border border-emerald-500/20 text-emerald-500 flex items-center justify-center mx-auto shadow-md">
+          <svg
+            class="w-8 h-8 animate-pulse"
+            fill="none"
+            stroke="currentColor"
+            viewBox="0 0 24 24">
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2.5"
+              d="M5 13l4 4L19 7" />
+          </svg>
+        </div>
+
+        <h3
+          class="font-serif text-2xl font-black text-zinc-900"
+          id="toast-title">
+          Pesan Berhasil Terkirim!
+        </h3>
+
+        <p
+          class="text-xs sm:text-sm text-zinc-500 font-light leading-relaxed"
+          id="toast-desc">
+          Information detail kampanye & parameter kolaborasi
+          Anda sudah terkirim ke dasbor kerja saya. Saya
+          akan menganalisis visual brand Anda dan merespons
+          dalam waktu 12 jam!
+        </p>
+
+        <button
+          onclick="closeSuccessToast()"
+          class="w-full py-3.5 rounded-2xl font-bold bg-gradient-to-r from-emerald-400 to-teal-400 text-white text-xs shadow-md hover:opacity-95 transition-all">
+          Hubungkan Koneksi Digital
+        </button>
+      </div>
+    </div>
+
+    <script>
+      // Custom Bilingual Translations Map
+      const translations = {
+        id: {
+          nav_home: "Beranda",
+          nav_about: "Tentang",
+          nav_journey: "Pengalaman",
+          nav_tools: "Alat Kerja",
+          nav_projects: "Portofolio",
+          nav_contact: "Kontak",
+
+          hero_badge: "Psychology & HR Enthusiast",
+          hero_headline:
+            "Content Creator, Social Media Specialist & HR Enthusiast",
+          hero_desc:
+            "Memadukan psikologi audiens dengan rekayasa konten media sosial kreatif. Ahli dalam merancang strategi digital yang adaptif terhadap dinamika algoritma, rekrutmen internal, dan employer branding berbasis data perilaku (audience behavior).",
+          hero_cta_work: "Lihat Portofolio",
+          hero_cta_contact: "Hubungi Saya",
+          hero_networks: "Hubungkan:",
+          hero_overlay_stat: "Sarjana Psikologi",
+          hero_overlay_desc:
+            "IPK 3.54 | Universitas Mercu Buana",
+
+          about_badge: "KENALI SAYA LEBIH DEKAT",
+          about_title:
+            "Menghubungkan Psikologi, Media Sosial & HR",
+          about_p1:
+            "Halo! Saya Dinda Safira Wardah, S.Psi, lulusan Psikologi dengan minat dan keahlian mendalam di bidang pembuatan konten, manajemen media sosial, serta pengelolaan sumber daya manusia (*HR Generalist Enthusiast*). Latar belakang psikologi saya memberikan keunggulan kompetitif dalam menganalisis perilaku audiens, menyaring kecocokan karakter kandidat, menyusun laporan asesmen komprehensif, dan melahirkan konsep komunikasi korporat yang berpusat pada keterikatan tulus (*employer branding*).",
+          about_p2:
+            "Skripsi saya yang berfokus pada dampak psikologis media sosial (*Doomscrolling & Kecemasan*) mendukung ketertarikan mendalam saya pada *Talent Acquisition*, rekrutmen berbasis kompetensi, dan pengembangan strategi kampanye digital kreatif yang humanis. Saya berdedikasi untuk terus berinovasi dalam mengoptimalkan potensi talenta internal sekaligus memperkuat visual branding organisasi.",
+          about_stat_1: "Tahun Pengalaman Profesional",
+          about_stat_2: "Konten Kampanye Kreatif",
+          about_stat_3: "IPK Akademik (S.Psi)",
+
+          journey_badge: "REKAM JEJAK KARIR & ORGANISASI",
+          journey_title: "Perjalanan Profesional",
+          j_pos_1:
+            "Social Media & Content Creator Specialist",
+          j_desc_1:
+            "Merancang strategi konten kreatif harian secara end-to-end (Canva & CapCut) untuk menaikkan brand awareness dan interaksi audiens pada akun resmi biro. Bertindak langsung sebagai video talent utama, tim dokumentasi, serta memandu jalannya sosialisasi program magang harian dan lowongan kerja. Berkolaborasi lintas divisi demi memastikan konsistensi visual branding.",
+          j_pos_new: "Staff Psikologi Intern",
+          j_desc_new:
+            "Mengelola seleksi awal kandidat (screening & CV filtration) untuk posisi Psikolog dan Staf Psikologi guna memverifikasi kompetensi yang sesuai. Melakukan proses interview kompetensi terpadu (mandiri & panel) untuk perusahaan klien dan internal biro, menyusun laporan hasil wawancara (interview report) serta laporan observasi psikodiagnostik yang komprehensif, menginisiasi kemitraan sekolah (school visit), serta memproduksi artikel marketing edukasi psikologi berbasis riset.",
+          j_pos_2: "Lead of Brand Ambassador",
+          j_desc_2:
+            "Memimpin dan mengoordinasikan tim Brand Ambassador dalam eksekusi kampanye digital, webinar, dan promosi platform. Menjadi perwakilan utama (face of the brand) sekaligus video talent edukasi psikologi dan promosi layanan konseling & webinar.",
+          j_pos_3: "Mentor & Public Speaker (KAP)",
+          j_desc_3:
+            "Membimbing, mengoordinasikan tanggung jawab manajemen waktu, dan mengarahkan ratusan mahasiswa baru agar adaptif dengan lingkungan perkuliahan. Memberikan presentasi penting secara kondusif di depan kelompok besar.",
+
+          tools_badge: "SENJATA KREATIF & OPERASIONAL",
+          tools_title: "Perangkat & Keahlian Teknis",
+          tool_desc_1:
+            "Memproduksikan konten video pendek yang dinamikal, merancang hook visual kencang, melakukan penyelarasan audio-video harian dengan retensi tinggi.",
+          tool_desc_2:
+            "Mendesain pamflet lowongan kerja, infografis edukasi psikologi berbasis riset empiris, serta merancang visual grid aset korporasi yang konsisten.",
+          tool_desc_hr:
+            "Melakukan penyaringan resume, mengeksekusi Behavioral Event Interview (BEI), menyusun laporan asesmen psikodiagnostik, dan integrasi modul ATS.",
+
+          projects_badge: "KARYA & REKAM JEJAK TERBAIK",
+          projects_title: "Galeri Proyek & Asesmen Pilihan",
+          proj_filter_all: "Semua",
+          proj_filter_reels: "Video Reels (Live)",
+          proj_filter_hr: "HR & Assessment Case",
+          proj_filter_strat: "Strategi Konten",
+          proj_desc_hr1:
+            "Bukti tata kelola seleksi awal (screening CV & sourcing) secara terintegrasi untuk posisi Psikolog dan Staf Psikologi guna memverifikasi kecocokan kompetensi kandidat.",
+          proj_desc_hr2:
+            "Penyusunan laporan hasil wawancara kompetensi (BEI) mandiri & panel, serta integrasi laporan observasi psikodiagnostik komprehensif bagi klien korporasi biro.",
+          proj_desc_3:
+            "Menerjemahkan riset skripsi ilmiah mengenai 'Doomscrolling & Kecemasan' ke dalam rangkaian infografis interaktif berbasis data perilaku (audience behavior) yang humanis.",
+          proj_view_detail: "Lihat Detail Strategi",
+          proj_view_detail_hr:
+            "Lihat Dokumen & Studi Kasus",
+
+          reels_grid_badge:
+            "Galeri Video Edukasi UMB Career & Mental Health",
+          reels_grid_title: "Live Interactive Video Reels",
+          reels_grid_desc:
+            "Kumpulan konten video interaktif, edukasi karir, tips wawancara, penulisan CV, dan psikologi populer harian yang diproduksi secara end-to-end.",
+          btn_load_more: "Lihat Lainnya",
+
+          contact_badge: "MARI BERKOLABORASI",
+          contact_title: "Hubungi Saya",
+          contact_intro_title:
+            "Mari kembangkan citra digital dan keterikatan audiens brand Anda",
+          contact_intro_desc:
+            "Apakah Anda butuh kurasi estetika media sosial yang berbasis psikologi audiens, produksi video kreatif harian, atau penyusunan strategi branding digital korporat?",
+          contact_whatsapp_label: "Hubungi WhatsApp",
+          contact_email_label: "Kirim Email Resmi",
+          contact_loc_label: "Area Lokasi Kerja",
+          contact_loc_val: "Ciledug, Tangerang / Remote",
+          form_name: "Nama Lengkap",
+          form_email: "Alamat Email",
+          form_message: "Pesan Kolaborasi / Ide Kampanye",
+          form_submit_btn: "Kirim Pesan Kolaborasi",
+
+          modal_impact: "Metrik Dampak Kampanye / Asesmen",
+          modal_strategy_deep:
+            "Ulasan Strategis Analisis Kasus",
+        },
+        en: {
+          nav_home: "Home",
+          nav_about: "About",
+          nav_journey: "Journey",
+          nav_tools: "Tools",
+          nav_projects: "Projects",
+          nav_contact: "Contact",
+
+          hero_badge: "Psychology & HR Enthusiast",
+          hero_headline:
+            "Content Creator, Social Media Specialist & HR Enthusiast",
+          hero_desc:
+            "Blending audience psychology with creative social media engineering. Skilled in crafting digital strategies adaptive to algorithm changes, internal recruitment, and employer branding based on behavioral patterns.",
+          hero_cta_work: "View Portfolio",
+          hero_cta_contact: "Contact Me",
+          hero_networks: "Connect:",
+          hero_overlay_stat: "Bachelor of Psychology",
+          hero_overlay_desc:
+            "GPA 3.54 | Universitas Mercu Buana",
+
+          about_badge: "GET TO KNOW ME",
+          about_title:
+            "Connecting Psychology, Social Media & HR",
+          about_p1:
+            "Hello! I am Dinda Safira Wardah, S.Psi, a Psychology graduate with deep interests and expertise in social media management, content creation, and human resource management (*HR Generalist Enthusiast*). My psychology background gives me a competitive edge in analyzing audience behavior, filtering candidate traits, compiling professional assessment reports, and crafting internal corporate messages centered on genuine engagement (*employer branding*).",
+          about_p2:
+            "My bachelor thesis, which focused on the psychological impacts of social media (*Doomscrolling & Anxiety*), supports my keen interest in *Talent Acquisition*, competency-based recruitment, and designing humanistic digital campaigns. I am dedicated to innovating in internal talent optimization while strengthening the organization's visual brand.",
+          about_stat_1: "Years Pro Experience",
+          about_stat_2: "Campaign Assets Built",
+          about_stat_3: "Academic GPA (S.Psi)",
+
+          journey_badge: "CAREER & ORGANIZATION TIMELINE",
+          journey_title: "Professional Journey",
+          j_pos_1:
+            "Social Media & Content Creator Specialist",
+          j_desc_1:
+            "Developed daily vertical content strategies (Canva & CapCut) to boost organic reach and audience metrics for the official Career Bureau. Served as host talent, handled capturing setups, and managed job opportunity templates.",
+          j_pos_new: "Staff Psychology Intern",
+          j_desc_new:
+            "Managed initial sourcing & CV filtration for Psychologist & Staff candidates to ensure qualification alignment. Handled competency interviews (solo & panel) for internal roles and corporate clients, drafted comprehensive interview and observation reports, established institutional school partnerships, and generated research-backed psychology articles for digital content marketing.",
+          j_pos_2: "Lead of Brand Ambassador",
+          j_desc_2:
+            "Coordinated digital outreach and webinar promotional assets for Brand Ambassadors. Served as the key video talent representing mental health education and promotional services for counseling packages.",
+          j_pos_3: "Mentor & Public Speaker (KAP)",
+          j_desc_3:
+            "Guided, coordinated time-management routines, and directed hundreds of freshmen to adapt to university ecosystems. Delivered impactful public presentations cleanly to mass student groups.",
+
+          tools_badge: "CREATIVE & PEOPLE WEAPONS",
+          tools_title: "Technical Mastery & Software",
+          tool_desc_1:
+            "Producing fast-paced vertical video elements, designing psychological hook triggers, and aligning narrative voiceovers perfectly for sustained high digital retention.",
+          tool_desc_2:
+            "Constructing daily clean visual vacancy formats, designing evidence-backed psych infographics, and organizing strict alignment layout grids.",
+          tool_desc_hr:
+            "Executing professional screening frameworks, structured Behavioral Event Interviewing (BEI), formulating diagnostic outputs, and operating candidate databases.",
+
+          projects_badge: "MY SELECTED WORK & RECORDS",
+          projects_title:
+            "Featured Case Studies & Assessment",
+          proj_filter_all: "All",
+          proj_filter_reels: "Video Reels (Live)",
+          proj_filter_hr: "HR & Assessment Case",
+          proj_filter_strat: "Content Strategy",
+          proj_desc_hr1:
+            "Integrated approach on initial resume analytics and sourcing architectures executed for Psychologist and Psychology Staff roles to filter core competencies.",
+          proj_desc_hr2:
+            "Compiling professional behavioral event interview data summaries and strategic psychodiagnostic observation records for corporate accounts.",
+          proj_desc_3:
+            "Translating scientific bachelor thesis data regarding 'Doomscrolling & Anxiety' into beautifully structured, informative visual carousels based on real behavioral patterns.",
+          proj_view_detail: "Analyze Campaign Strategy",
+          proj_view_detail_hr: "Review Case Documents",
+
+          reels_grid_badge:
+            "UMB Career & Mental Health Educational Gallery",
+          reels_grid_title: "Live Interactive Video Reels",
+          reels_grid_desc:
+            "A collection of interactive video content, career education, interview tips, CV writing hacks, and daily popular psychology produced end-to-end.",
+          btn_load_more: "Load More",
+
+          contact_badge: "LET'S COLLABORATE",
+          contact_title: "Get in Touch",
+          contact_intro_title:
+            "Let's grow your digital presence and audience connection",
+          contact_intro_desc:
+            "In need of customized social media curation backed by audience psychology, dynamic vertical content creation, or cohesive corporate branding systems?",
+          contact_whatsapp_label: "Direct WhatsApp",
+          contact_email_label: "Official Inbound Email",
+          contact_loc_label: "Active Work Location",
+          contact_loc_val: "Ciledug, Tangerang / Remote",
+          form_name: "Full Name",
+          form_email: "Email Address",
+          form_message: "Bespoke Collaboration Scope",
+          form_submit_btn: "Transmit Inbound Message",
+
+          modal_impact:
+            "Campaign Impact / Assessment Metrics",
+          modal_strategy_deep:
+            "Strategic Case Evaluation Summary",
+        },
+      };
+
+      // Extensive Project Details Dataset for modal popups
+      const projectData = {
+        1: {
+          category: "HR & Assessment Framework",
+          title:
+            "Talent Acquisition & Competency Screening",
+          image:
+            "https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&q=80&w=800",
+          stat1: "500+",
+          stat1Label: "CVs Screened",
+          stat2: "94%",
+          stat2Label: "Sourcing Accuracy",
+          stat3: "2 Positions",
+          stat3Label: "Successfully Filled",
+          details_id:
+            "Mengeksekusi penyaringan CV pelamar kerja dan pencarian kandidat pasif (sourcing) menggunakan parameter kompetensi yang selaras untuk posisi profesional Psikolog & Staf Psikologi. Memastikan efisiensi administrasi rekrutmen hingga ke tahap wawancara.",
+          details_en:
+            "Executed detailed screening filters and strategic sourcing frameworks based on strict core organizational competencies for Psychologist and Associate openings, boosting recruitment matching velocities.",
+        },
+        2: {
+          category: "Psychodiagnostic & Interview Case",
+          title:
+            "Psychodiagnostic Reporting & Interview BEI",
+          image:
+            "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&q=80&w=800",
+          stat1: "Mandiri/Panel",
+          stat1Label: "Interview Method",
+          stat2: "100%",
+          stat2Label: "Report Confidentiality",
+          stat3: "Multi-Client",
+          stat3Label: "Assessment Pipeline",
+          details_id:
+            "Melakukan interviu mendalam berbasis perilaku (BEI) untuk membedah riwayat kompetensi kandidat. Menyusun resume hasil interviu terpadu serta mengintegrasikan data observasi ke dalam format laporan psikodiagnostik formal bagi manajemen perusahaan klien biro.",
+          details_en:
+            "Conducted Behavior Event Interviews (BEI) to capture deep profile competencies, synthesis observation metrics, and generated comprehensive, boardroom-ready psychological assessment data reports.",
+        },
+        3: {
+          category: "Strategy Planning",
+          title: "Doomscrolling Visual Insight Campaign",
+          image:
+            "https://images.unsplash.com/photo-1516062423079-7ca13cdc7f5a?auto=format&fit=crop&q=80&w=800",
+          stat1: "3.54 GPA",
+          stat1Label: "Academic Base",
+          stat2: "450+",
+          stat2Label: "Infographic Saves",
+          stat3: "80K+",
+          stat3Label: "Audience Reach",
+          details_id:
+            "Menyederhanakan temuan riset skripsi mengenai dampak doomscrolling terhadap kecemasan menjadi rangkaian slide infografis pastel minimalis. Membantu audiens mengidentifikasi kecanduan media sosial secara interaktif.",
+          details_en:
+            "Transformed scientific bachelor thesis insights regarding doomscrolling and anxiety into digestible minimalist pastel slides. Helped users evaluate their social media patterns interactively.",
+        },
+      };
+
+      // 12 Instagram Reels Metadata
+      const instagramReels = [
+        { id: "DOIUJFDiZNL", platform: "UMB Career" },
+        { id: "DOKa5M7E2Hr", platform: "UMB Career" },
+        { id: "DSoqvqfCTAQ", platform: "UMB Career" },
+        { id: "DSwaD9MiWig", platform: "UMB Career" },
+        { id: "DXqHLeOiT3j", platform: "UMB Career" },
+        { id: "DXvt6ukpqbY", platform: "UMB Career" },
+        { id: "DX0aUrlpoqp", platform: "UMB Career" },
+        { id: "DYYZIGCpCsp", platform: "UMB Career" },
+        { id: "DYYcrBNJw2b", platform: "UMB Career" },
+        { id: "DYYq-4pp01x", platform: "UMB Career" },
+        { id: "DYeBh8Spq_U", platform: "UMB Career" },
+        { id: "DUXZ34gibgI", platform: "UMB Career" },
+      ];
+
+      // State managers
+      let currentLanguage = "id";
+
+      // Initialize preloader fade out on window load
+      window.addEventListener("load", () => {
+        const preloader =
+          document.getElementById("preloader");
+        if (preloader) {
+          preloader.classList.add("opacity-0");
+          setTimeout(() => {
+            preloader.remove();
+          }, 700);
+        }
+
+        renderReelsGrid();
+        handleScrollReveal();
+      });
+
+      // Sticky Navbar logic
+      window.addEventListener("scroll", () => {
+        const nav = document.getElementById("navbar");
+        if (window.scrollY > 30) {
+          nav.classList.remove("py-5");
+          nav.classList.add("py-3");
+        } else {
+          nav.classList.remove("py-3");
+          nav.classList.add("py-5");
+        }
+
+        handleScrollReveal();
+      });
+
+      // Language Toggle System
+      function setLanguage(lang) {
+        currentLanguage = lang;
+        localStorage.setItem("dinda_portfolio_lang", lang);
+
+        document
+          .querySelectorAll("[data-i18n]")
+          .forEach((element) => {
+            const key = element.getAttribute("data-i18n");
+            if (translations[lang][key]) {
+              if (
+                element.tagName === "INPUT" ||
+                element.tagName === "TEXTAREA"
+              ) {
+                element.setAttribute(
+                  "placeholder",
+                  translations[lang][key],
+                );
+              } else {
+                element.innerHTML = translations[lang][key];
+              }
+            }
+          });
+
+        // Toggle UI dynamic label metrics for open modal cases if active
+        const modalImpact = document.getElementById(
+          "modal-impact-label",
+        );
+        const modalStrat = document.getElementById(
+          "modal-strategy-label",
+        );
+        if (modalImpact && modalStrat) {
+          modalImpact.innerText =
+            translations[lang]["modal_impact"];
+          modalStrat.innerText =
+            translations[lang]["modal_strategy_deep"];
+        }
+
+        const btnId =
+          document.getElementById("btn-lang-id");
+        const btnEn =
+          document.getElementById("btn-lang-en");
+
+        if (lang === "id") {
+          btnId.className =
+            "px-3 py-1 text-xs font-bold rounded-lg transition-all bg-gradient-to-r from-rose-300 to-rose-400 text-white shadow";
+          btnEn.className =
+            "px-3 py-1 text-xs font-bold rounded-lg transition-all text-zinc-500 hover:text-zinc-800";
+        } else {
+          btnEn.className =
+            "px-3 py-1 text-xs font-bold rounded-lg transition-all bg-gradient-to-r from-rose-300 to-rose-400 text-white shadow";
+          btnId.className =
+            "px-3 py-1 text-xs font-bold rounded-lg transition-all text-zinc-500 hover:text-zinc-800";
+        }
+      }
+
+      // Check storage
+      const savedLanguage = localStorage.getItem(
+        "dinda_portfolio_lang",
+      );
+      if (
+        savedLanguage &&
+        (savedLanguage === "en" || savedLanguage === "id")
+      ) {
+        setLanguage(savedLanguage);
+      } else {
+        setLanguage("id");
+      }
+
+      // Render Interactive Reels Grid
+      function renderReelsGrid() {
+        const container = document.getElementById(
+          "reels-grid-items",
+        );
+        if (!container) return;
+        container.innerHTML = "";
+
+        instagramReels.forEach((reel, index) => {
+          const item = document.createElement("div");
+          item.className = `glass-card rounded-[32px] overflow-hidden flex flex-col h-full p-3 sm:p-4 ${index >= 6 ? "hidden hidden-reel" : ""}`;
+
+          item.innerHTML = `
+              <div class="w-full bg-[#faf6f0] rounded-[24px] overflow-hidden border border-zinc-200/50 neu-inset flex-grow relative flex items-center justify-center">
+                  <iframe class="w-full h-[450px]" src="https://www.instagram.com/reel/${reel.id}/embed/" frameborder="0" scrolling="no" allowtransparency="true"></iframe>
+              </div>
+              <div class="pt-4 pb-2 px-2 text-center">
+                  <span class="inline-block mb-1.5 text-[9px] bg-rose-100/60 text-rose-500 px-2.5 py-1 rounded-full font-bold uppercase tracking-wider">Instagram</span>
+                  <h5 class="text-sm font-bold text-zinc-800">Live Production Reels</h5>
+              </div>
+          `;
+          container.appendChild(item);
+        });
+
+        const btnLoadMore = document.getElementById(
+          "btn-load-more-container",
+        );
+        if (instagramReels.length > 6) {
+          btnLoadMore.classList.remove("hidden");
+        } else {
+          btnLoadMore.classList.add("hidden");
+        }
+      }
+
+      function loadMoreReels() {
+        const hiddenReels =
+          document.querySelectorAll(".hidden-reel");
+        hiddenReels.forEach((reel) => {
+          reel.classList.remove("hidden", "hidden-reel");
+          reel.style.opacity = "0";
+          reel.style.transform = "translateY(20px)";
+          void reel.offsetWidth;
+          reel.style.transition =
+            "opacity 0.6s ease, transform 0.6s ease";
+          reel.style.opacity = "1";
+          reel.style.transform = "translateY(0)";
+        });
+
+        document
+          .getElementById("btn-load-more-container")
+          .classList.add("hidden");
+      }
+
+      // Project categorization filter
+      function filterProjects(category) {
+        const cards = document.querySelectorAll(
+          "#projects-grid .project-card",
+        );
+        const reelsWorkspace = document.getElementById(
+          "reels-grid-workspace",
+        );
+        const filterButtons = [
+          "all",
+          "reels",
+          "hr-assessment",
+          "strategy",
+        ];
+
+        filterButtons.forEach((btn) => {
+          const element = document.getElementById(
+            `btn-filter-${btn}`,
+          );
+          if (element) {
+            if (btn === category) {
+              element.className =
+                "px-5 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition-all bg-zinc-900 text-white shadow";
+            } else {
+              element.className =
+                "px-5 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition-all text-zinc-600 hover:text-zinc-900";
+            }
+          }
+        });
+
+        // Handle Reels Grid Workspace visibility
+        if (category === "reels" || category === "all") {
+          reelsWorkspace.classList.remove("hidden");
+          reelsWorkspace.style.opacity = "1";
+          reelsWorkspace.style.transform = "scale(1)";
+        } else {
+          reelsWorkspace.classList.add("hidden");
+        }
+
+        // Filter Grid Mixed Cards
+        cards.forEach((card) => {
+          const cardCategory =
+            card.getAttribute("data-category");
+          card.style.opacity = "0";
+          card.style.transform = "scale(0.95)";
+
+          setTimeout(() => {
+            if (
+              category === "all" ||
+              cardCategory === category
+            ) {
+              card.style.display = "block";
+              setTimeout(() => {
+                card.style.opacity = "1";
+                card.style.transform = "scale(1)";
+              }, 50);
+            } else {
+              card.style.display = "none";
+            }
+          }, 250);
+        });
+      }
+
+      // Modal management for portfolio details
+      function openProjectModal(id) {
+        const data = projectData[id];
+        if (!data) return;
+
+        document.getElementById(
+          "modal-category",
+        ).innerText = data.category;
+        document.getElementById("modal-title").innerText =
+          data.title;
+        document.getElementById("modal-image").src =
+          data.image;
+        document.getElementById("modal-details").innerText =
+          currentLanguage === "id"
+            ? data.details_id
+            : data.details_en;
+
+        document.getElementById(
+          "modal-stat1-label",
+        ).innerText = data.stat1Label;
+        document.getElementById(
+          "modal-stat1-val",
+        ).innerText = data.stat1;
+        document.getElementById(
+          "modal-stat2-label",
+        ).innerText = data.stat2Label;
+        document.getElementById(
+          "modal-stat2-val",
+        ).innerText = data.stat2;
+        document.getElementById(
+          "modal-stat3-label",
+        ).innerText = data.stat3Label;
+        document.getElementById(
+          "modal-stat3-val",
+        ).innerText = data.stat3;
+
+        const modal =
+          document.getElementById("project-modal");
+        const modalContent = document.getElementById(
+          "project-modal-content",
+        );
+
+        modal.classList.remove("hidden");
+        setTimeout(() => {
+          modal.classList.remove("opacity-0");
+          modalContent.classList.remove("scale-95");
+        }, 50);
+      }
+
+      function closeProjectModal() {
+        const modal =
+          document.getElementById("project-modal");
+        const modalContent = document.getElementById(
+          "project-modal-content",
+        );
+
+        modal.classList.add("opacity-0");
+        modalContent.classList.add("scale-95");
+        setTimeout(() => {
+          modal.classList.add("hidden");
+        }, 300);
+      }
+
+      // Mobile Menu Mechanism
+      const mobileMenu =
+        document.getElementById("mobile-menu");
+      const hamburgerIcon = document.getElementById(
+        "hamburger-icon",
+      );
+      const btnMobileMenu = document.getElementById(
+        "btn-mobile-menu",
+      );
+
+      if (btnMobileMenu) {
+        btnMobileMenu.addEventListener("click", () => {
+          toggleMobileMenu();
+        });
+      }
+
+      function toggleMobileMenu() {
+        mobileMenu.classList.toggle("hidden");
+        if (mobileMenu.classList.contains("hidden")) {
+          hamburgerIcon.setAttribute(
+            "d",
+            "M4 6h16M4 12h16M4 18h16",
+          );
+        } else {
+          hamburgerIcon.setAttribute(
+            "d",
+            "M6 18L18 6M6 6l12 12",
+          );
+        }
+      }
+
+      // Contact form submission to WhatsApp
+      function handleContactSubmit(event) {
+        event.preventDefault();
+        const name = document.getElementById(
+          "form-input-name",
+        ).value;
+        const email = document.getElementById(
+          "form-input-email",
+        ).value;
+        const message = document.getElementById(
+          "form-input-message",
+        ).value;
+        const btnSubmit = document.getElementById(
+          "btn-submit-form",
+        );
+        const origText = btnSubmit.innerHTML;
+
+        btnSubmit.disabled = true;
+        btnSubmit.innerHTML = `
+            <svg class="animate-spin h-5 w-5 text-white" fill="none" viewBox="0 0 24 24">
+                <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4" />
+                <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z" />
+            </svg>
+            <span>Transmitting...</span>
+        `;
+
+        const waNumber = "6285711086583";
+        const textMessage = `Halo Dinda Safira Wardah, S.Psi,%0A%0ASaya ingin berkolaborasi!%0A%0A*Nama:* ${encodeURIComponent(name)}%0A*Email:* ${encodeURIComponent(email)}%0A*Detail Pesan/Proyek:*%0A${encodeURIComponent(message)}%0A%0ATerima kasih!`;
+        const waUrl = `https://wa.me/${waNumber}?text=${textMessage}`;
+
+        setTimeout(() => {
+          window.open(waUrl, "_blank");
+          btnSubmit.disabled = false;
+          btnSubmit.innerHTML = origText;
+
+          document.getElementById("form-input-name").value =
+            "";
+          document.getElementById(
+            "form-input-email",
+          ).value = "";
+          document.getElementById(
+            "form-input-message",
+          ).value = "";
+
+          openSuccessToast();
+        }, 1000);
+      }
+
+      function openSuccessToast() {
+        const toast =
+          document.getElementById("success-toast");
+        toast.classList.remove("hidden");
+        setTimeout(() => {
+          toast.classList.remove("opacity-0");
+        }, 50);
+      }
+
+      // Close toast
+      function closeSuccessToast() {
+        const toast =
+          document.getElementById("success-toast");
+        toast.classList.add("opacity-0");
+        setTimeout(() => {
+          toast.classList.add("hidden");
+        }, 300);
+      }
+
+      // Scroll Reveal Intersection
+      function handleScrollReveal() {
+        const reveals = document.querySelectorAll(
+          ".scroll-reveal",
+        );
+        reveals.forEach((element) => {
+          const elementTop =
+            element.getBoundingClientRect().top;
+          const windowHeight = window.innerHeight;
+          if (elementTop < windowHeight - 50) {
+            element.classList.add("active");
+          }
+        });
+      }
+    </script>
+  </body>
+</html>
